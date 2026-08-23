@@ -1,0 +1,36 @@
+
+Title 
+Font Family - Inter Display, Font Size - 178, Line Height - 240, Letterspacing - (-7), weight - semi bold
+
+Heading 1 / Medium 
+Font Family - Inter Display, Font Size - 80, Line Height - 100, Letterspacing - (-1.6), weight - medium
+
+Heading 2 / Medium 
+Font Family - Inter Display, Font Size - 40, Line Height - 48, Letterspacing - (-0.8), weight - medium
+
+Heading 2 / Semibold 
+Font Family - Inter Display, Font Size - 40, Line Height - 48, Letterspacing - (-0.8), weight - medium
+
+Heading 3 / Semibold
+Font Family - Inter Display, Font Size - 32, Line Height - 40, Letterspacing - (-0.16), weight - semi bold
+
+Body 1 / Semi
+Font Family - Inter Display, Font Size - 24, Line Height - 32, Letterspacing - (-0.48), weight - semi bold
+
+Body 1 / Regular
+Font Family - Inter Display, Font Size - 24, Line Height - 32, Letterspacing - (-0.48), weight - regular
+
+Body 2 / Medium
+Font Family - Inter Display, Font Size - 20, Line Height - 28, Letterspacing - (-0.2), weight - medium
+
+Body 3 / Medium
+Font Family - Inter Display, Font Size - 18, Line Height - 28, Letterspacing - (0), weight - medium
+
+Body 3 / Regular
+Font Family - Inter Display, Font Size - 18, Line Height - 28, Letterspacing - (0), weight - regular
+
+Action
+Font Family - Inter Display,Font Size - 18, Line Height - 28, Letterspacing - (0), weight - medium
+
+Mono 
+Font Family - Roboto Mono, Font Size - 16, Line Height - 24, Letterspacing - (-0.16), weight - regular
